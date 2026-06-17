@@ -6,21 +6,21 @@
 
 🏠 [[Home]]
 
-🇸🇦 [[Arabic-Documentation]]
+🇸🇦 [[Arabic Documentation]]
 
-🇬🇧 [[English-Documentation]]
+🇬🇧 [[English Documentation]]
 
 ---
 
 ## ⚙ Technical Docs
 
-🏗 [[Website-Structure]]
+🏗 [[Website Structure]]
 
-🔍 [[SEO-Documentation]]
+🔍 [[SEO Documentation]]
 
-🚀 [[Deployment-Guide]]
+🚀 [[Deployment Guide]]
 
-📋 [[Change-Log]]
+📋 [[Change Log]]
 
 ---
 
@@ -50,6 +50,8 @@
 
 💬 https://wa.me/966547194788
 
+📞 0547194788
+
 ---
 
 ### Status
@@ -58,6 +60,6 @@
 
 🟢 Maintained
 
-🟢 SEO Ready
+🟢 SEO Optimized
 
 🟢 Mobile Friendly
