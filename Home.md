@@ -47,12 +47,17 @@ This wiki contains information about:
 
 ## 📄 Documentation
 
-- [[Arabic-Documentation]]
-- [[English-Documentation]]
-- [[Website-Structure]]
-- [[SEO-Documentation]]
-- [[Deployment-Guide]]
-- [[Change-Log]]
+[[Arabic Documentation|Arabic‐Documentation]]
+
+[[English Documentation|English‐Documentation]]
+
+[[Website Structure|Website‐Structure]]
+
+[[SEO Documentation|SEO‐Documentation]]
+
+[[Deployment Guide|Deployment‐Guide]]
+
+[[Change Log|Change‐Log]]
 ---
 
 # Business Information
