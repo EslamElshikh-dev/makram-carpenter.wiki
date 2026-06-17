@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🪚 Makram Furniture Repair &amp; Custom Wardrobes Services</h1><hr><h1>Welcome</h1><p>Welcome to the official documentation wiki for the Makram Furniture Repair &amp; Custom Wardrobes Services website.</p><p>This wiki contains information about:</p><ul><li><p>Website structure</p></li><li><p>SEO implementation</p></li><li><p>Services documentation</p></li><li><p>Deployment information</p></li><li><p>Maintenance guidelines</p></li></ul><hr><h1>Quick Links</h1><h2>📄 Documentation</h2><ul><li><p>[[Arabic Documentation]]</p></li><li><p>[[English Documentation]]</p></li><li><p>[[Website Structure]]</p></li><li><p>[[SEO Documentation]]</p></li><li><p>[[Deployment Guide]]</p></li></ul><hr><h1>Business Information</h1>
+<!--StartFragment--><html><head></head><body><h1>🪚 Makram Furniture Repair &amp; Custom Wardrobes Services</h1><hr><h1>Welcome</h1><p>Welcome to the official documentation wiki for the Makram Furniture Repair &amp; Custom Wardrobes Services website.</p><p>This wiki contains information about:</p><ul><li><p>Website Structure</p></li><li><p>SEO Documentation</p></li><li><p>Services Documentation</p></li><li><p>Deployment Information</p></li><li><p>Maintenance Guidelines</p></li></ul><hr><h1>Quick Links</h1><h2>📄 Documentation</h2><ul><li><p>[[Arabic Documentation]]</p></li><li><p>[[English Documentation]]</p></li><li><p>[[Website Structure]]</p></li><li><p>[[SEO Documentation]]</p></li><li><p>[[Deployment Guide]]</p></li><li><p>[[Change Log]]</p></li></ul><hr><h1>Business Information</h1>
 Item | Value
 -- | --
 Business Name | Makram Furniture Repair & Custom Wardrobes Services
@@ -14,7 +14,7 @@ Website | https://makram-carpnter.com
 </html># 🪚 Makram Furniture Repair & Custom Wardrobes Services
 
 <p align="center">
-  <img src="https://imgg.io/images/2026/06/16/532865bca6d2f34d71e7d25e231bfde5.png" width="160">
+<img src="https://imgg.io/images/2026/06/16/532865bca6d2f34d71e7d25e231bfde5.png" width="160">
 </p>
 
 <p align="center">
@@ -35,11 +35,11 @@ Welcome to the official documentation wiki for the Makram Furniture Repair & Cus
 
 This wiki contains information about:
 
-* Website structure
-* SEO implementation
-* Services documentation
-* Deployment information
-* Maintenance guidelines
+* Website Structure
+* SEO Documentation
+* Services Documentation
+* Deployment Information
+* Maintenance Guidelines
 
 ---
 
@@ -47,17 +47,13 @@ This wiki contains information about:
 
 ## 📄 Documentation
 
-[[Arabic Documentation|Arabic‐Documentation]]
+* [[Arabic Documentation]]
+* [[English Documentation]]
+* [[Website Structure]]
+* [[SEO Documentation]]
+* [[Deployment Guide]]
+* [[Change Log]]
 
-[[English Documentation|English‐Documentation]]
-
-[[Website Structure|Website‐Structure]]
-
-[[SEO Documentation|SEO‐Documentation]]
-
-[[Deployment Guide|Deployment‐Guide]]
-
-[[Change Log|Change‐Log]]
 ---
 
 # Business Information
@@ -87,7 +83,11 @@ This wiki contains information about:
 
 ### Eng. Eslam Elshikh
 
-Cybersecurity Engineer | Web Developer | Google Product Expert
+Cybersecurity Engineer
+
+Web Developer
+
+Google Product Expert
 
 🌐 https://eslam-elshikh.com/
 
